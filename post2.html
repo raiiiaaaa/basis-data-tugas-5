@@ -1,0 +1,250 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Post 2</title>
+</head>
+<body>
+    <div class="container">
+        <!-- navbar -->
+        <nav>
+            <div class="container-navbar">
+                <img src="logo.png" alt="my-logo" class="logo-img">
+                <ul class="ul-navbar">
+                    <li class="li-navbar">
+                        <a href="index.html" class="a-navbar">Post 1</a>
+                    </li>
+                    <li>
+                        <a href="#" class="a-navbar">Post 2</a>
+                    </li>
+                    <li>
+                        <a href="kontak.html" class="a-navbar">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <!-- navbar end -->
+
+        <!-- artikel -->
+        <div class="container-artikel">
+            <div class="artikel-content">
+
+                <!-- isi artikel -->
+                <h1>Apa itu SQL, DDL, DML, DCL, dan TCL?</h1>
+
+                <!-- sql -->
+                <h2>SQL</h2>
+                <p>SQL adalah singkatan dari Structured Query Language atau bahasa Kueri Terstruktur, yaitu merupakan 
+                    bahasa pemrograman untuk mengelola sistem manajamen basis data seperti menambahkan data, mencari 
+                    data, memperbarui data, dan menghapus data yang tersimpan dalam bentuk tabel. SQL memiliki beberapa 
+                    jenis sebagai berikut : </p>
+                <!-- sql end -->
+
+                <ol>
+                    <!-- ddl -->
+                    <h2><li>Data Definition Language (DDL)</li></h2>
+                    <p>Merupakan sub perintah yang digunakan untuk mendefinisikan atau mengubah struktur basis data. 
+                        DDL memiliki 3 perintah penting yakni create yang berarti perintah membuat sejumlah kebutuhan 
+                        seperti tabel, indeks, dan tampilan.<br><br>
+                        
+                        Perintah selanjutnya yakni alter, yang merupakan perintah mengubah tabel yang telah dibuat. 
+                        Lalu perintah lainnya adalah drop yang berarti perintah untuk menghapus database maupun tabel.</p>
+                        
+                        <!-- ddl table -->
+                    <table border="1" cellspacing="0" cellpadding="8">
+                    <thead>
+                        <tr style="background-color:#f2f2f2;">
+                        <th>Perintah Dasar</th>
+                        <th>Penjelasan</th>
+                        <th>Fungsi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>CREATE DATABASE nama_database;</td>
+                        <td>Membuat database baru.</td>
+                        <td>Menyediakan wadah untuk menyimpan tabel dan objek database.</td>
+                        </tr>
+                        <tr>
+                        <td>CREATE TABLE nama_tabel (...);</td>
+                        <td>Membuat tabel baru dengan kolom dan tipe data tertentu.</td>
+                        <td>Mendefinisikan struktur tabel untuk menyimpan data.</td>
+                        </tr>
+                        <tr>
+                        <td>ALTER TABLE nama_tabel ADD nama_kolom tipe_data;</td>
+                        <td>Menambah kolom baru pada tabel yang sudah ada.</td>
+                        <td>Menyesuaikan struktur tabel tanpa menghapus data.</td>
+                        </tr>
+                        <tr>
+                        <td>ALTER TABLE nama_tabel MODIFY nama_kolom tipe_data;</td>
+                        <td>Mengubah tipe data atau panjang kolom.</td>
+                        <td>Menyesuaikan tipe data sesuai kebutuhan.</td>
+                        </tr>
+                        <tr>
+                        <td>DROP TABLE nama_tabel;</td>
+                        <td>Menghapus tabel dari database.</td>
+                        <td>Menghapus struktur tabel secara permanen.</td>
+                        </tr>
+                        <tr>
+                        <td>TRUNCATE TABLE nama_tabel;</td>
+                        <td>Menghapus semua isi tabel tanpa menghapus struktur.</td>
+                        <td>Mengosongkan tabel dengan cepat tanpa log transaksi.</td>
+                        </tr>
+                    </tbody>
+                    </table>
+                        <!-- ddl table end -->
+                    <!-- ddl end -->
+
+                    <!-- dml -->
+                    <h2><li>Data Manipulation Language (DML)</li></h2>
+                    <p>Merupakan sub perintah yang digunakan untuk memanipulasi data yang sudah ada. DML memiliki empat 
+                        perintah penting, yakni insert adalah perintah untuk memasukkan atau menyisipkan data baru dalam tabel.<br><br>
+                        
+                        Perintah kedua dalam DML adalah select, yakni perintah yang bisa digunakan untuk mengambil dan menampilkan 
+                        data dari satu atau lebih tabel. Kemudian perintah update, yakni untuk memperbarui atau mengubah data yang 
+                        sudah ada dalam tabel. Sementara perintah terakhir adalah delete, yaitu perintah menghapus data dari tabel. </p>
+
+                        <!-- dml table -->
+                    <table border="1" cellspacing="0" cellpadding="8">
+                    <thead>
+                        <tr style="background-color:#f2f2f2;">
+                        <th>Perintah Dasar</th>
+                        <th>Penjelasan</th>
+                        <th>Fungsi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>SELECT * FROM nama_tabel;</td>
+                        <td>Menampilkan semua data dari tabel.</td>
+                        <td>Melihat isi tabel secara keseluruhan.</td>
+                        </tr>
+                        <tr>
+                        <td>SELECT kolom1, kolom2 FROM nama_tabel WHERE kondisi;</td>
+                        <td>Menampilkan data tertentu dengan kondisi.</td>
+                        <td>Menampilkan data sesuai kriteria yang ditentukan.</td>
+                        </tr>
+                        <tr>
+                        <td>INSERT INTO nama_tabel (kolom1, kolom2, ...) VALUES (nilai1, nilai2, ...);</td>
+                        <td>Menambahkan data baru ke tabel.</td>
+                        <td>Menyimpan data baru ke dalam tabel.</td>
+                        </tr>
+                        <tr>
+                        <td>UPDATE nama_tabel SET kolom1 = nilai1 WHERE kondisi;</td>
+                        <td>Mengubah data tertentu dalam tabel.</td>
+                        <td>Memperbarui data tanpa menambah baris baru.</td>
+                        </tr>
+                        <tr>
+                        <td>DELETE FROM nama_tabel WHERE kondisi;</td>
+                        <td>Menghapus data tertentu dari tabel.</td>
+                        <td>Menghapus baris data berdasarkan kondisi tertentu.</td>
+                        </tr>
+                        <tr>
+                        <td>SELECT COUNT(*), AVG(kolom), SUM(kolom), MIN(kolom), MAX(kolom) FROM nama_tabel;</td>
+                        <td>Menghitung nilai agregat dari kolom tertentu.</td>
+                        <td>Mendapatkan hasil statistik dari data.</td>
+                        </tr>
+                    </tbody>
+                    </table>
+                        <!-- dml table end -->
+                    <!-- dml end -->
+
+                    <!-- dcl -->
+                    <h2><li>Data Control Language (DCL)</li></h2>
+                    <p>Merupakan sub perintah yang digunakan untuk memberi izin dan mengatur hak akses database. Jenis ini memungkinkan 
+                        melakukan pengontrolan data dan server database. DCL berisi perintah-perintah untuk memberikan atau mencabut izin 
+                        akses pada tabel atau objek basis data lainnya.<br><br>
+                        
+                        SQL jenis ini memiliki dua perintah penting, yakni grant yang berarti memberi hak atau izin akses pada tabel/objek database 
+                        lainnya dari admin kepada pengguna. Perintah kedua yakni revoke, adalah perintah mencabut hak/izin akses yang sudah diberikan 
+                        kepada pengguna. Kedua perintah ini memiliki fungsi yang bertolak belakang.</p>
+
+                        <!-- dcl table -->
+                    <table border="1" cellspacing="0" cellpadding="8">
+                    <thead>
+                        <tr style="background-color:#f2f2f2;">
+                        <th>Perintah Dasar</th>
+                        <th>Penjelasan</th>
+                        <th>Fungsi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>GRANT SELECT ON nama_tabel TO nama_user;</td>
+                        <td>Memberikan izin SELECT pada pengguna.</td>
+                        <td>Mengizinkan user melihat isi tabel.</td>
+                        </tr>
+                        <tr>
+                        <td>GRANT ALL PRIVILEGES ON nama_database.* TO nama_user;</td>
+                        <td>Memberikan semua hak akses pada pengguna.</td>
+                        <td>Memberi wewenang penuh terhadap database.</td>
+                        </tr>
+                        <tr>
+                        <td>REVOKE INSERT, UPDATE ON nama_tabel FROM nama_user;</td>
+                        <td>Mencabut hak akses tertentu dari pengguna.</td>
+                        <td>Menghapus izin agar user tidak bisa mengubah data.</td>
+                        </tr>
+                    </tbody>
+                    </table>
+                        <!-- dcl table end -->
+                    <!-- dcl end -->
+                    
+                    <!-- tcl -->
+                    <h2><li>Transaction Control Language (TCL)</li></h2>
+                    <p>Merupakan sub perintah bahasa kontrol transaksi yang digunakan dalam DBMS untuk memanipulasi transaksi. Perintah ini memberikan 
+                        kemampuan kontrol terhadap operasi operasional dalam basis data, seperti melakukan commit atau rollback.</p>
+                        
+                        <!-- tcl table -->
+                    <table border="1" cellspacing="0" cellpadding="8">
+                    <thead>
+                        <tr style="background-color:#f2f2f2;">
+                        <th>Perintah Dasar</th>
+                        <th>Penjelasan</th>
+                        <th>Fungsi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>START TRANSACTION;</td>
+                        <td>Memulai blok transaksi baru.</td>
+                        <td>Menandai awal serangkaian perintah SQL sebagai satu kesatuan.</td>
+                        </tr>
+                        <tr>
+                        <td>COMMIT;</td>
+                        <td>Menyimpan seluruh perubahan selama transaksi.</td>
+                        <td>Menetapkan hasil transaksi secara permanen.</td>
+                        </tr>
+                        <tr>
+                        <td>ROLLBACK;</td>
+                        <td>Membatalkan perubahan sebelum disimpan.</td>
+                        <td>Mengembalikan data ke kondisi awal sebelum transaksi.</td>
+                        </tr>
+                        <tr>
+                        <td>SAVEPOINT nama_titik;</td>
+                        <td>Menyimpan titik sementara dalam transaksi.</td>
+                        <td>Memungkinkan rollback ke titik tertentu.</td>
+                        </tr>
+                        <tr>
+                        <td>ROLLBACK TO nama_titik;</td>
+                        <td>Mengembalikan transaksi ke titik SAVEPOINT tertentu.</td>
+                        <td>Membatalkan sebagian transaksi tanpa mengulang dari awal.</td>
+                        </tr>
+                    </tbody>
+                    </table>
+                        <!-- tcl table end -->
+                    <!-- tcl end -->
+                </ol>
+                <!-- isi artikel end -->
+            </div>
+        </div>
+        <!-- artikel end -->
+
+         <!-- footer -->
+        <div class="container-footer">
+            <small>Hak Cipta : &copy; 2025 - Rayya Sevareno</small>
+        </div>
+        <!-- footer end -->
+    </div>
+</body>
+</html>
